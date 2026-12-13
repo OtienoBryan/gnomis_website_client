@@ -1,0 +1,29 @@
+# Gnomis Quality Products and Food Store — robots.txt
+# https://www.nairobispices.co.ke
+
+User-agent: *
+Allow: /
+
+# Block transactional & private pages
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /orders
+Disallow: /api/
+Disallow: /*?*utm_
+Disallow: /*?*ref=
+Disallow: /*?*session=
+
+# Allow important assets
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.webp$
+Allow: /*.svg$
+
+# Crawl-delay hints (milliseconds between requests)
+Crawl-delay: 1
+
+# Sitemap (dynamic — includes all products, categories, brands, origins and blog posts)
+Sitemap: https://www.nairobispices.co.ke/sitemap.xml
